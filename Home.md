@@ -1,4 +1,5 @@
 Welcome to the linux_workstation_configs wiki!
+
 Please feel welcome to contribute - just find yourself an open issue and start over.
 If you have requests or suggestions to improve this project, let me know!
 
